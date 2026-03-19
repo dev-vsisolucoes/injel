@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Imports>
+    <File>C:\meus arquivos\projetos\injel\importacao\20201130\import_clientes.xlsx</File>
+    <Import>
+        <Enabled>true</Enabled>
+        <Name>tban</Name>
+        <BusinessObject>com.sotisolutions.sge.geral.pessoa.bo.PessoaBO</BusinessObject>
+        <BusinessObjectKeyColumns>AN_FILIAL, AN_CODIGO</BusinessObjectKeyColumns>
+        <BusinessObjectValidation>false</BusinessObjectValidation>
+        <StartRow>1</StartRow>
+    </Import>
+</Imports>

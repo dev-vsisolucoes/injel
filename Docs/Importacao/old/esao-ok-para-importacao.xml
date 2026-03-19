@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Imports>
+    <File>D:\OneDrive\clientes\injel\importacao\esao-ok-para-importacao.xlsx</File>
+    <Import>
+        <Enabled>true</Enabled>
+        <Name>produto</Name>
+        <BusinessObject>com.sotisolutions.sge.estoque.produto.bo.ProdutoBO</BusinessObject>
+        <BusinessObjectKeyColumns>ESAO_FILIAL, ESAO_NUM_PROD</BusinessObjectKeyColumns>
+        <BusinessObjectValidation>false</BusinessObjectValidation>
+        <StartRow>4003</StartRow>
+    </Import>
+</Imports>

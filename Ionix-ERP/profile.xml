@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><profile>
+<config>
+<login company="13" database="" env="Administrativo" pass="0b6ikfq9CQs11aSCnNXIog==" rememberCredential="true" user="vsisolucoes"/>
+<filters>
+<filter PageSize="" field1="" field2="" kCalendar1="" kCalendar2="" module="" operator1="" operator2="" operator3="" sort="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 80, 35, 100, 66, 87, 263, 320, 164, 100, 100, 100, 100, 100, 100, 35, 100, 15, 35, 35" FilterListIndex="0" PageSize="5000" Status="" calendar1="17/12/2020" calendar2="17/12/2020" field1="CNPJ./CPF." field2="" module="Parceiros" operator1="Contém" operator2="Até" sort="2|ASCENDING" value0="consumi" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 0, 57, 38, 50, 50, 33, 44, 0, 34, 161, 195, 120, 77, 79, 67, 43, 341, 185, 30, 45, 67, 139" FilterListIndex="0" PageSize="9999999999" Status="NF_EM_ABERTO=true,NF_CORRELACIONADA=true,NF_PROCESSADA=true,NF_ENVIADA=true,NF_CANCELADA=true,NF_DIVERGENTE=true,NF_FINALIZADA=true" calendar1="01/02/2026" calendar2="31/03/2026" field1="Dt. Emissão" field2="Dt. Emissão" module="Nota Fiscal Emitida" operator1="De" operator2="Até" sort="11|ASCENDING" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 0, 0, 70, 159, 68, 100, 100, 37, 197, 100, 100, 100, 100, 100, 100, 34, 125, 300" FilterListIndex="0" PageSize="9999999999" Status="PEDIDO_ABERTO=true,PEDIDO_APROVADO=true,PEDIDO_ATENDIDO_PARCIAL=true,PEDIDO_CORRELACIONADO=true,PEDIDO_CANCELADO=true,PEDIDO_LIBERADO_PRODUCAO=true,PEDIDO_LIBERADO_FATURA=true,PEDIDO_ATENDIDO_TOTAL=true" calendar1="17/12/2020" calendar2="17/12/2020" field1="" field2="" module="Pedido de Vendas" operator1="De" operator2="Até" sort="4|DESCENDING" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 0, 100, 100, 350, 100, 651" FilterListIndex="0" PageSize="10" Status="" calendar1="19/12/2020" calendar2="19/12/2020" field1="Número" field2="" module="Cupom Fiscal" operator1="Igual" operator2="Até" sort="3|DESCENDING" value0="5325" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 0, 100, 400, 100, 35" FilterListIndex="0" PageSize="10" Status="" calendar1="25/01/2021" calendar2="25/01/2021" field1="" field2="" module="Períodos" operator1="De" operator2="Até" sort="" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 314, 236, 641, 776" FilterListIndex="0" PageSize="9999999999" Status="" calendar1="29/01/2021" calendar2="29/01/2021" field1="" field2="" module="Parâmetros do Sistema" operator1="De" operator2="Até" sort="" value0="pad" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 0, 60, 0, 0, 100, 40, 310, 15, 15, 15, 50, 100, 15, 15, 25, 15, 116, 143, 80, 80, 80, 80, 80, 80, 80, 80, 80, 80, 130, 100, 100, 50, 50, 50, 15" FilterListIndex="0" PageSize="9999999999" Status="PRODUTO_SITUACAO_EM_CADASTRAMENTO=true,PRODUTO_SITUACAO_LIBERADO=true,PRODUTO_SITUACAO_CANCELADO=true,PRODUTO_SITUACAO_OBSOLETO=true" calendar1="12/02/2021" calendar2="12/02/2021" field1="" field2="" module="Produtos" operator1="De" operator2="Até" sort="2|ASCENDING" value0="003834" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 0, 70, 35, 152, 64, 80, 78, 0, 159, 165, 225, 52, 41, 69, 100, 100, 100, 100, 100, 80, 50, 35" FilterListIndex="0" PageSize="10" Status="EM_CADASTRAMENTO=true,NAO_IMPRESSA=true,REVISADA=true,IMPRESSA=true,PERDIDA=true,INICIADA=true,ENCERRADA=true,CANCELADA=true" calendar1="24/02/2021" calendar2="24/02/2021" field1="" field2="" module="Cotação de Vendas" operator1="De" operator2="Até" sort="14|ASCENDING" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 0, 51, 27, 50, 0, 120, 200, 300, 100, 60, 69, 156, 0, 101, 41, 580" FilterListIndex="0" PageSize="9999999999" Status="NF_EM_ABERTO=true,NF_CORRELACIONADA=true,NF_PROCESSADA=true,NF_ENVIADA=true,NF_CANCELADA=true,NF_DIVERGENTE=true,NF_FINALIZADA=true" calendar1="04/03/2021" calendar2="04/03/2021" field1="" field2="" module="Nota Fiscal Recebida" operator1="De" operator2="Até" sort="3|DESCENDING" value0="162619" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 0, 50, 0, 70, 0, 150, 150, 120, 80, 80, 0, 50, 300, 35" FilterListIndex="0" PageSize="10" Status="PEDIDO_ABERTO=true,PEDIDO_APROVADO=true,PEDIDO_ATENDIDO_PARCIAL=true,PEDIDO_CORRELACIONADO=true,PEDIDO_CANCELADO=true,PEDIDO_LIBERADO_PRODUCAO=true,PEDIDO_LIBERADO_FATURA=true,PEDIDO_ATENDIDO_TOTAL=true" calendar1="10/04/2021" calendar2="10/04/2021" field1="" field2="" module="Pedido de Compras" operator1="De" operator2="Até" sort="" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 70, 0, 102, 100, 250, 40, 40, 80, 80, 141, 100, 100, 150, 150, 150, 200, 200, 80, 150, 100, 300, 100" FilterListIndex="2" PageSize="9999999999" Status="TITULO_EM_ABERTO=true,TITULO_A_COMPENSAR=true,TITULO_FINALIZADO=false,TITULO_CANCELADO=false,TITULO_AGUARDANDO_PREST_CONTAS=true" calendar1="08/11/2021" calendar2="08/11/2021" field1="" field2="" module="Títulos a Pagar" operator1="De" operator2="Até" sort="10|ASCENDING" value0="008374" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 0, 100, 111, 20, 125, 50, 250, 35, 40, 70, 220, 150, 100, 100, 63" FilterListIndex="0" PageSize="9999999999" Status="AGUARDANDO_INSPECAO=true,INSPECIONADO=true,EM_ESTOQUE=true" calendar1="12/11/2021" calendar2="12/11/2021" field1="" field2="" module="Movimento de Estoque" operator1="De" operator2="Até" sort="2|DESCENDING" value0="NF-162619" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 100, 0, 250, 250, 250, 40, 40, 80, 80, 50, 100, 100, 150, 150, 150, 200, 200, 80, 150, 100, 300, 100" FilterListIndex="0" PageSize="10" Status="TITULO_EM_ABERTO=true,TITULO_A_COMPENSAR=true,TITULO_FINALIZADO=true,TITULO_CANCELADO=true" calendar1="03/03/2022" calendar2="03/03/2022" field1="" field2="" module="Títulos a Receber" operator1="De" operator2="Até" sort="2|ASCENDING" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 0, 100, 350, 120, 120, 35, 35" FilterListIndex="0" PageSize="10" Status="" calendar1="25/01/2024" calendar2="25/01/2024" field1="" field2="" module="Localização" operator1="De" operator2="Até" sort="" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 0, 100, 0, 300, 0, 750, 35" FilterListIndex="0" PageSize="10" Status="" calendar1="03/02/2024" calendar2="03/02/2024" field1="" field2="" module="Condições Comerciais" operator1="De" operator2="Até" sort="" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 100, 40, 500, 60, 500, 35, 2030" FilterListIndex="0" PageSize="10" Status="" calendar1="11/06/2024" calendar2="11/06/2024" field1="" field2="" module="Perfil Fiscal de Produtos" operator1="De" operator2="Até" sort="2|ASCENDING" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 100, 100, 304, 400, 58, 35" FilterListIndex="0" PageSize="10" Status="" calendar1="12/07/2024" calendar2="12/07/2024" field1="" field2="" module="Usuários" operator1="De" operator2="Até" sort="2|ASCENDING" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 100, 400, 35" FilterListIndex="0" PageSize="10" Status="" calendar1="12/07/2024" calendar2="12/07/2024" field1="" field2="" module="Permissões" operator1="De" operator2="Até" sort="" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="25, 0, 100, 50, 600, 500, 500, 30, 15" FilterListIndex="0" PageSize="50" Status="" calendar1="12/07/2024" calendar2="12/07/2024" field1="" field2="" module="Natureza de Operação" operator1="De" operator2="Até" sort="4|ASCENDING" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 0, 100, 30, 100, 50, 120, 0, 150, 150, 250, 300, 100, 100, 300, 350, 80, 30, 35" FilterListIndex="0" PageSize="10" Status="NF_EM_ABERTO=true,NF_CORRELACIONADA=true,NF_PROCESSADA=true,NF_ENVIADA=true,NF_CANCELADA=true,NF_DIVERGENTE=true,NF_FINALIZADA=true" calendar1="25/07/2024" calendar2="25/07/2024" field1="" field2="" module="Nota Fiscal Expedida" operator1="De" operator2="Até" sort="" value0="" value1="" value2=""/>
+<filter AndOrOperator="E" ColumnWidth="35, 0, 100, 100, 0, 130, 100, 300, 130, 100, 300, 30, 35" FilterListIndex="0" PageSize="10" Status="COTACAO_STATUS_EM_ABERTO=true,COTACAO_STATUS_ATUALIZADA=true,COTACAO_STATUS_PARCIAL=true,COTACAO_STATUS_FINALIZADA=true" calendar1="21/01/2025" calendar2="21/01/2025" field1="" field2="" module="Cotação de Compras" operator1="De" operator2="Até" sort="" value0="" value1="" value2=""/>
+</filters>
+</config>
+<Windows>
+    <Window id="Parceiros" size="1500,733"/>
+  <Window id="Parceiro" size="1354,603"/>
+  <Window id="Nota Fiscal Emitida" size="1908,915"/>
+  <Window id="Nota Fiscal" size="1354,603"/>
+  <Window id="Pedido de Vendas" size="1508,782"/>
+  <Window id="Cupom Fiscal" size="1908,915"/>
+  <Window id="Períodos" size="1354,603"/>
+  <Window id="Parâmetros do Sistema" size="1908,874"/>
+  <Window id="Produtos" size="1908,915"/>
+  <Window id="Histórico de Item" size="956,580"/>
+  <Window id="Cotação de Vendas" size="1908,915"/>
+  <Window id="Nota Fiscal Recebida" size="1694,700"/>
+  <Window id="Pedido de Compras" size="527,303"/>
+  <Window id="Títulos a Pagar" size="1354,603"/>
+  <Window id="Movimento de Estoque" size="1901,909"/>
+  <Window id="Títulos a Receber" size="1354,603"/>
+  <Window id="Dados da Empresa" size="1354,603"/>
+  <Window id="Usuários" size="1465,687"/>
+  <Window id="Localização" size="804,574"/>
+  <Window id="Condições Comerciais" size="804,574"/>
+  <Window id="Perfil Fiscal de Produtos" size="1414,831"/>
+  <Window id="Permissões" size="804,615"/>
+  <Window id="Gerenciador de Relatórios" size="919,679"/>
+  <Window id="Natureza de Operação" size="1112,755"/>
+  <Window id="Nota Fiscal Expedida" size="804,615"/>
+  <Window id="Cotação de Compras" size="1614,926"/>
+  </Windows>
+</profile>

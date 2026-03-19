@@ -1,0 +1,109 @@
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\vsi.sync.service.exe.config
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\vsi.sync.service.exe
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\vsi.sync.service.pdb
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\vsi.sync.custom.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\khronus.framework.core.v2.5.4.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Newtonsoft.Json.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Auth.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\MySql.Data.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Sheets.v4.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Core.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.Shared.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportSource.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Interop.CAPICOM.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Interop.MSXML2.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\BarcodeLib.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\MessagingToolkit.QRCode.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\NReco.PdfGenerator.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\FlashControlV71.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\stdole.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\ShockwaveFlashObjects.dll
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\vsi.sync.custom.pdb
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\vsi.sync.custom.dll.config
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\khronus.framework.core.v2.5.4.pdb
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\khronus.framework.core.v2.5.4.dll.config
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Newtonsoft.Json.xml
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Auth.pdb
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Auth.xml
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Sheets.v4.pdb
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Sheets.v4.xml
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.pdb
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.xml
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Core.pdb
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\bin\Release\Google.Apis.Core.xml
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\obj\x86\Release\sync-service.csprojAssemblyReference.cache
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\obj\x86\Release\sync_service.ProjectInstaller.resources
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\obj\x86\Release\sync-service.csproj.GenerateResource.cache
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\obj\x86\Release\sync-service.csproj.CoreCompileInputs.cache
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\obj\x86\Release\sync-service.csproj.CopyComplete
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\obj\x86\Release\vsi.sync.service.exe
+C:\meus arquivos\projetos\eduit\projetos\sync\sync-service\sync-service\obj\x86\Release\vsi.sync.service.pdb
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\vsi.sync.service.exe.config
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\vsi.sync.service.exe
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\vsi.sync.service.pdb
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\vsi.sync.custom.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\khronus.framework.core.v2.5.4.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Newtonsoft.Json.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Auth.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\MySql.Data.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Sheets.v4.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Core.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.Shared.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportSource.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Interop.CAPICOM.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Interop.MSXML2.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\BarcodeLib.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\MessagingToolkit.QRCode.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\NReco.PdfGenerator.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\FlashControlV71.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\stdole.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\ShockwaveFlashObjects.dll
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\vsi.sync.custom.pdb
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\vsi.sync.custom.dll.config
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\khronus.framework.core.v2.5.4.pdb
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\khronus.framework.core.v2.5.4.dll.config
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Newtonsoft.Json.xml
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Auth.pdb
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Auth.xml
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Sheets.v4.pdb
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Sheets.v4.xml
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.pdb
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.xml
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Core.pdb
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\bin\Release\Google.Apis.Core.xml
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\obj\x86\Release\sync-service.csprojAssemblyReference.cache
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\obj\x86\Release\sync_service.ProjectInstaller.resources
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\obj\x86\Release\sync-service.csproj.GenerateResource.cache
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\obj\x86\Release\sync-service.csproj.CopyComplete
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\obj\x86\Release\vsi.sync.service.exe
+C:\VsiSolucoes\clientesOmie\eduit\eduit\sync\sync-service\sync-service\obj\x86\Release\vsi.sync.service.pdb

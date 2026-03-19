@@ -1,0 +1,5 @@
+java.io.IOException: Server returned HTTP response code: 503 for URL: http://www.vsintegra.com.br/clientes/injel/ionix-erp/update.xml
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(Unknown Source)
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(Unknown Source)
+	at br.com.vsisolucoes.ionix.update.UpdateUI.setVisible(UpdateUI.java:347)
+	at br.com.vsisolucoes.ionix.update.Main.main(Main.java:5)

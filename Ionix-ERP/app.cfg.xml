@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Application>
+<AutoUpdate>
+        <Url>http://www.vsintegra.com.br/clientes/injel/ionix-erp</Url>
+  </AutoUpdate>
+<Server>
+        <Url>https://www.vsisolucoes.com.br/app/cmanager/core/rest/v1.0/</Url>
+    </Server>
+	<DataBases>
+    <DataBase>
+      <Name>Demo</Name>
+      <ConnectionString>jdbc:mysql://mysql.vsintegra.com.br:3306/vsisolucoes04?user=vsisolucoes04;password=v123456;;autoReconnect=true;maxReconnects=3;autoReconnectForPools=true;charset=utf8;zeroDateTimeBehavior=convertToNull</ConnectionString>
+      <DriverName>com.mysql.jdbc.Driver</DriverName>
+      <Log>
+        <Enabled>true</Enabled>
+        <FileName>C:\Users\fernanda\AppData\Local\VSI Soluções\Ionix-ERP\log\ionix.log</FileName>
+        <MaxSize>1024</MaxSize>
+      </Log>
+      <Backup>
+        <Enabled>true</Enabled>
+        <Destination>C:\Users\fernanda\AppData\Local\VSI Soluções\Ionix-ERP\log\ionix.log</Destination>
+        <Schedule>23:59:59</Schedule>
+      </Backup>
+    </DataBase>
+	</DataBases>
+</Application>

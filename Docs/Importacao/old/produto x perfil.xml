@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Imports>
+    <File>D:\OneDrive\clientes\injel\importacao\produto x perfil.xlsx</File>
+    <Import>
+        <Enabled>true</Enabled>
+        <Name>efat</Name>
+        <BusinessObject>com.sotisolutions.sge.fiscal.perfilproduto.bo.PerfilProdutoItemBO</BusinessObject>
+        <BusinessObjectKeyColumns>EFAT_ID</BusinessObjectKeyColumns>
+        <BusinessObjectValidation>false</BusinessObjectValidation>
+        <StartRow>1</StartRow>
+    </Import>
+</Imports>
