@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Injel.Tasks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d88db6faaf6cb14c03dacd9b53404732fd02c062")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b6ec7631b483b4a5117e3ad0ba7dcd7158344ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("Injel.Tasks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Injel.Tasks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
